@@ -9,7 +9,7 @@ What this repo provides that the base currently doesn't:
 * Refactored dependencies so you can use RemoteExecution with no dependencies, so long as you provide a couple factories.
 [x][x][x][/]
 * Made a minor fix to void method calls (guid is wasted on correlation id) [x][x][x][/]
-* Fine tuned control over void method calls (Attributes) [x] [x] [.] [.]
+* Fine tuned control over void method calls (Attributes) [x][x][.][.]
 * Encrypted messages (lidgren) [x][x][x][.]
 * Protobuf messages & serialization (depends on protobuf-net) [x][x][.][.]
 * IPEndPoint provision- you can receive the IPEndPoint as a parameter in a method call (lidgren, server only) [x][x][.][.]
