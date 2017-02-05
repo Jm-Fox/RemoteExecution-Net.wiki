@@ -18,6 +18,8 @@ What this repo provides that the base currently doesn't:
 * Durable client channels (lidgren, will attempt to reconnect if connection is lost) [x][.][.][.]
 * Service Fabric classes for seamless hosting in service fabric clusters [x][.][.][.]
 
+Total progress: 20/35 (~57%)
+
 ---
 
 I found RemoteExecution while researching networking options for a game hobby of mine. I am making these changes so I can use RemoteExecution for client/server/cluster communication.
