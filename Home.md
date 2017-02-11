@@ -16,7 +16,7 @@ What this repo provides that the base currently doesn't:
 * Protobuf messages & serialization (depends on protobuf-net) [x][x][x][.]
 * IPEndPoint provision- you can receive the IPEndPoint as a parameter in a method call (lidgren, server only) [x][x][.][.]
 * Client channel wrapper- you can add functionality to an existing channel [x][.][.][/]
-* Aggregate client channels (lidgren, will force client to use a single net peer) [x][x][x][.]
+* Shared client channels (lidgren, can force client to use a single net peer) [x][x][x][.]
 * Durable client channels (lidgren, will attempt to reconnect if connection is lost) [x][.][.][.]
 * Service Fabric classes for seamless hosting in service fabric clusters [x][.][.][.]
 
