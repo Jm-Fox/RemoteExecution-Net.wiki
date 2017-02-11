@@ -8,7 +8,7 @@ What this repo provides that the base currently doesn't:
 
 * Refactored dependencies so you can use RemoteExecution with no dependencies, so long as you provide a couple factories.
 [x][x][x][/]
-* Replace tests which now always fail on the first try due to the refactor [.]
+* Fix or replace tests which always fail on the first or second try [.]
 * Fix deserialization vulnerability [x]
 * Made a minor fix to void method calls (guid is wasted on correlation id) [x][x][x][/]
 * Fine tuned control over void method calls (Attributes) [x][x][x][.]
