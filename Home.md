@@ -20,7 +20,7 @@ What this repo provides that the base currently doesn't:
 * Durable client channels (lidgren, will attempt to reconnect if connection is lost) [x][x][x][x]
 * Service Fabric classes for seamless hosting in service fabric clusters [x][.][.][.]
 
-Total progress: 33/39 (~77%)
+Total progress: 33/39 (~85%)
 
 ---
 
