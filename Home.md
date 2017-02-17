@@ -5,22 +5,27 @@ Welcome to the Jm-Fox/RemoteExecution-Net wiki!
 What this repo provides that the base currently doesn't:
 
 [written] [cleaned up] [tests written/pass] [example projects updated/created]
+[.] wip / scheduled
+[/] not applicable
+[x] done
+[r] removed (lazy)
 
 * Refactored dependencies so you can use RemoteExecution with no dependencies, so long as you provide a couple factories.
 [x][x][x][/]
-* Fix or replace tests which always fail on the first try [.]
+* Fix or replace tests which always fail on the first try [r]
 * Fix deserialization vulnerability [x]
 * Made a minor fix to void method calls (guid is wasted on correlation id) [x][x][x][/]
-* Fine tuned control over void method calls (Attributes) [x][x][x][.]
+* Fine tuned control over directional (one/two way) method calls (Attributes) [x][x][x][r]
+* Timeouts for two-way method invocations [x][x][r][r]
 * Encrypted messages (lidgren) [x][x][x][x]
 * Protobuf messages & serialization (depends on protobuf-net) [x][x][x][x]
-* IPEndPoint provision- you can receive the IPEndPoint as a parameter in a method call (lidgren, server only) [x][x][.][x]
+* IPEndPoint provision- you can receive the IPEndPoint as a parameter in a method call (lidgren, server only) [x][x][r][x]
 * Client channel wrapper- you can add functionality to an existing channel [x][x][x][/]
 * Shared client channels (lidgren, can force client to use a single net peer) [x][x][x][x]
 * Durable client channels (lidgren, will attempt to reconnect if connection is lost) [x][x][x][x]
 * Service Fabric classes for seamless hosting in service fabric clusters [x][.][.][.]
 
-Total progress: 33/39 (~85%)
+Total progress: 40/43 (~93%)
 
 ---
 
